@@ -1,0 +1,19 @@
+project Stratos is
+
+   for Languages use ("Ada");
+   for Source_Dirs use ("src");
+   for Object_Dir  use "obj";
+   for Library_Name use "stratos";
+   for Library_Dir  use "lib";
+   for Library_Kind use "static";
+
+   package Compiler is
+      for Default_Switches ("Ada") use
+        ("-gnat2012", "-gnatwa", "-gnatyy", "-O2", "-g");
+   end Compiler;
+
+   package Builder is
+      for Default_Switches ("Ada") use ("-j0");
+   end Builder;
+
+end Stratos;

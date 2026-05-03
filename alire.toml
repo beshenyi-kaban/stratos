@@ -1,0 +1,11 @@
+name = "stratos"
+description = "STCA / MTCD library for ATC surveillance processing"
+version = "0.4.2"
+authors = ["Stratos Contributors"]
+maintainers = ["maint@example.invalid"]
+licenses = "Apache-2.0"
+project-files = ["stratos.gpr"]
+tags = ["atc", "asterix", "kalman", "stca"]
+
+[build-switches]
+release.optimization = "Performance"
